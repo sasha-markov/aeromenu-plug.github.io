@@ -1,4 +1,4 @@
-# Aero Menú
+# Status
 
 The service isn’t available currently. I am rebuilding it to
 catch up with competitors.
