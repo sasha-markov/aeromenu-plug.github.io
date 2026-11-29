@@ -1,3 +1,7 @@
+---
+site.github.is_project_page: false
+---
+
 # Status
 
 The service isn’t available currently. I am rebuilding it to
